@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,614 +6,659 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Bhavishna K | Portfolio</title>
+    <title>Antique Auction | Discover Timeless Treasures</title>
 
     <link rel="stylesheet" href="style.css">
 
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .valuation-display {
+            padding: 70px 8%;
+            background: #f8f4ed;
+        }
+
+        .valuation-display .section-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .valuation-count {
+            background: #eaddc7;
+            padding: 13px 18px;
+            border-radius: 8px;
+            margin: 25px 0;
+            font-size: 14px;
+            color: #30251d;
+        }
+
+        .valuation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 320px));
+            gap: 25px;
+        }
+
+        .valuation-card {
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(48,37,29,0.08);
+        }
+
+        .valuation-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            background: #eee5d8;
+            display: block;
+        }
+
+        .valuation-info {
+            padding: 20px;
+        }
+
+        .valuation-info h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 25px;
+            color: #30251d;
+            margin-bottom: 12px;
+        }
+
+        .valuation-info p {
+            font-size: 13px;
+            color: #655548;
+            margin-bottom: 9px;
+            overflow-wrap: anywhere;
+        }
+
+        .valuation-status {
+            display: inline-block;
+            background: #fff0d5;
+            color: #94631d;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        .valuation-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .valuation-actions button {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .valuation-actions button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .valuation-approve {
+            background: #526b4b;
+        }
+
+        .valuation-reject {
+            background: #963f35;
+        }
+
+        .valuation-empty {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            color: #806f5e;
+        }
+
+        @media(max-width: 600px) {
+            .valuation-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- NAVBAR -->
-
+    <!-- NAVIGATION BAR -->
     <header class="navbar">
 
         <div class="logo">
-            <span>B</span>havishna
+            <span>✦</span> ANTIQUE AUCTION
         </div>
 
         <nav>
             <a href="#home">Home</a>
+            <a href="#collections">Collections</a>
+            <a href="#auctions">Auctions</a>
+            <a href="expert-valuation.html">Expert Valuation</a>
+            <a href="seller-dashboard.html">Seller Dashboard</a>
             <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
         </nav>
 
-        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="login.html" class="register-btn">Register</a>
+        </div>
 
     </header>
 
-
-    <!-- HOME -->
-
-    <section id="home" class="hero">
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
 
         <div class="hero-content">
 
-            <div class="available">
-                <span></span> Available for opportunities
-            </div>
-
-            <p class="hello">Hello, I'm</p>
+            <p class="subtitle">DISCOVER THE BEAUTY OF HISTORY</p>
 
             <h1>
-                Bhavishna <span>K.</span>
+                Every Antique <br>
+                Has a <span>Story.</span>
             </h1>
 
-            <h2>
-                B.Tech Information Technology Student
-            </h2>
-
-            <p class="intro">
-                Passionate about web development, programming and
-                creating modern digital experiences with clean and
-                responsive designs.
+            <p class="hero-description">
+                Explore rare treasures, timeless collectibles
+                and extraordinary antiques from around the world.
             </p>
 
-            <div class="buttons">
+            <div class="hero-buttons">
 
-                <a href="#projects" class="btn primary">
-                    View My Work →
+                <a href="#collections" class="primary-btn">
+                    Explore Collection →
                 </a>
 
-                <a href="resume.pdf" class="btn secondary" download>
-                    Download Resume
-                </a>
-
-            </div>
-
-            <div class="socials">
-
-                <a href="#" title="LinkedIn">in</a>
-
-                <a href="mailto:bhavishna12703@gmail.com" title="Email">
-                    @
-                </a>
-
-                <a href="#" title="GitHub">
-                    GH
+                <a href="#auctions" class="secondary-btn">
+                    View Auctions
                 </a>
 
             </div>
 
         </div>
 
-
-        <!-- HERO CARD -->
-
-        <div class="hero-card">
-
-            <div class="circle circle-one"></div>
-            <div class="circle circle-two"></div>
-
-            <div class="profile-card">
-
-                <div class="profile-icon">
-                    &lt;/&gt;
-                </div>
-
-                <p>BUILDING WITH</p>
-
-                <h3>
-                    HTML · CSS · JS
-                </h3>
-
-                <div class="mini-line"></div>
-
-                <p class="code-text">
-                    &lt;developer /&gt;
-                </p>
-
-            </div>
-
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=1000"
+                alt="Vintage antique painting">
         </div>
 
     </section>
 
+    <!-- COLLECTIONS SECTION -->
+    <section class="collections" id="collections">
 
-    <!-- ABOUT -->
+        <div class="section-heading">
 
-    <section id="about" class="section">
+            <p>CURATED FOR COLLECTORS</p>
 
-        <div class="section-title">
-            <p>GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
-        </div>
+            <h2>Explore Our Collections</h2>
 
-        <div class="about-container">
-
-            <div class="about-box">
-
-                <div class="number">01</div>
-
-                <h3>Who I Am</h3>
-
-                <p>
-                    I am Bhavishna K, currently pursuing B.Tech
-                    Information Technology at Mount Zion College
-                    of Engineering and Technology.
-                </p>
-
-                <p>
-                    I enjoy designing modern websites and developing
-                    applications that are simple, useful and
-                    user-friendly.
-                </p>
-
-            </div>
-
-
-            <div class="about-box">
-
-                <div class="number">02</div>
-
-                <h3>What I Do</h3>
-
-                <p>
-                    I have knowledge of HTML, CSS, JavaScript,
-                    Java and Python. I am interested in improving
-                    my programming and web development skills.
-                </p>
-
-                <div class="tags">
-
-                    <span>Web Development</span>
-                    <span>Programming</span>
-                    <span>UI Design</span>
-
-                </div>
-
-            </div>
+            <span>
+                Discover beautiful pieces that carry history and elegance.
+            </span>
 
         </div>
 
-    </section>
+        <!-- SEARCH AND FILTER -->
+        <div class="search-filter">
 
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search antique products...">
 
-    <!-- SKILLS -->
-
-    <section id="skills" class="section skills-section">
-
-        <div class="section-title">
-
-            <p>MY EXPERTISE</p>
-
-            <h2>Technical <span>Skills</span></h2>
-
-        </div>
-
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-
-                <div class="skill-top">
-                    <div class="skill-icon html">5</div>
-                    <h3>HTML</h3>
-                    <span>90%</span>
-                </div>
-
-                <div class="progress">
-                    <div style="width:90%"></div>
-                </div>
-
-                <p>
-                    Creating structured and semantic web pages.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-top">
-                    <div class="skill-icon css">3</div>
-                    <h3>CSS</h3>
-                    <span>85%</span>
-                </div>
-
-                <div class="progress">
-                    <div style="width:85%"></div>
-                </div>
-
-                <p>
-                    Designing responsive and attractive interfaces.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-top">
-                    <div class="skill-icon js">JS</div>
-                    <h3>JavaScript</h3>
-                    <span>75%</span>
-                </div>
-
-                <div class="progress">
-                    <div style="width:75%"></div>
-                </div>
-
-                <p>
-                    Adding interaction and functionality to websites.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-top">
-                    <div class="skill-icon java">☕</div>
-                    <h3>Java</h3>
-                    <span>70%</span>
-                </div>
-
-                <div class="progress">
-                    <div style="width:70%"></div>
-                </div>
-
-                <p>
-                    Developing programming solutions using Java.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-top">
-                    <div class="skill-icon python">Py</div>
-                    <h3>Python</h3>
-                    <span>75%</span>
-                </div>
-
-                <div class="progress">
-                    <div style="width:75%"></div>
-                </div>
-
-                <p>
-                    Building applications and solving problems.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-top">
-                    <div class="skill-icon vscode">&lt;/&gt;</div>
-                    <h3>VS Code</h3>
-                    <span>85%</span>
-                </div>
-
-                <div class="progress">
-                    <div style="width:85%"></div>
-                </div>
-
-                <p>
-                    Developing and managing web projects efficiently.
-                </p>
-
-            </div>
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="jewellery">Jewellery</option>
+                <option value="collectibles">Collectibles</option>
+                <option value="paintings">Paintings</option>
+            </select>
 
         </div>
 
-    </section>
+        <!-- PRODUCT CARDS -->
+        <div class="product-container" id="productContainer">
 
+            <!-- PRODUCT 1 -->
+            <div class="product-card" data-category="jewellery">
 
-    <!-- PROJECTS -->
+                <img
+                    src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700"
+                    alt="Vintage Jewellery">
 
-    <section id="projects" class="section">
+                <div class="product-info">
 
-        <div class="section-title">
+                    <h3>Vintage Jewellery</h3>
 
-            <p>MY RECENT WORK</p>
+                    <p>Rare vintage jewellery collection.</p>
 
-            <h2>Featured <span>Projects</span></h2>
+                    <h4>Current Bid: ₹5,000</h4>
 
-        </div>
+                    <button
+                        class="bid-btn"
+                        data-name="Vintage Jewellery"
+                        data-price="5000">
+                        Place Bid
+                    </button>
 
-
-        <div class="projects-grid">
-
-
-            <div class="project-card">
-
-                <div class="project-number">
-                    01
-                </div>
-
-                <div class="project-icon">
-                    🧮
-                </div>
-
-                <h3>Simple Calculator</h3>
-
-                <p>
-                    A responsive calculator application developed
-                    using HTML, CSS and JavaScript.
-                </p>
-
-                <div class="project-tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <div class="project-number">
-                    02
-                </div>
-
-                <div class="project-icon">
-                    🎬
-                </div>
-
-                <h3>Netflix Clone</h3>
-
-                <p>
-                    A responsive streaming platform interface
-                    inspired by modern movie websites.
-                </p>
-
-                <div class="project-tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>Responsive</span>
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <div class="project-number">
-                    03
-                </div>
-
-                <div class="project-icon">
-                    ✅
-                </div>
-
-                <h3>TO-DO List</h3>
-
-                <p>
-                    A task management application that allows
-                    users to create and manage their tasks.
-                </p>
-
-                <div class="project-tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <div class="project-number">
-                    04
-                </div>
-
-                <div class="project-icon">
-                    🍔
-                </div>
-
-                <h3>Food Delivery Website</h3>
-
-                <p>
-                    A food ordering website with restaurant menu,
-                    food items and cart functionality.
-                </p>
-
-                <div class="project-tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <div class="project-number">
-                    05
-                </div>
-
-                <div class="project-icon">
-                    🛒
-                </div>
-
-                <h3>Classifieds Application</h3>
-
-                <p>
-                    A used-products marketplace interface for
-                    buying and selling products online.
-                </p>
-
-                <div class="project-tags">
-                    <span>Web</span>
-                    <span>JavaScript</span>
-                    <span>UI</span>
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <div class="project-number">
-                    06
-                </div>
-
-                <div class="project-icon">
-                    📊
-                </div>
-
-                <h3>Project Dashboard</h3>
-
-                <p>
-                    A project management dashboard for tracking
-                    tasks based on their current status.
-                </p>
-
-                <div class="project-tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT -->
-
-    <section id="contact" class="section contact-section">
-
-        <div class="section-title">
-
-            <p>LET'S CONNECT</p>
-
-            <h2>Contact <span>Me</span></h2>
-
-        </div>
-
-
-        <div class="contact-container">
-
-            <div class="contact-info">
-
-                <h3>
-                    Have a project in mind?
-                </h3>
-
-                <p>
-                    I would love to connect and discuss new
-                    opportunities, projects and ideas.
-                </p>
-
-
-                <div class="contact-item">
-
-                    <div>☎</div>
-
-                    <div>
-                        <small>Phone</small>
-                        <p>+91 9486454201</p>
-                    </div>
-
-                </div>
-
-
-                <div class="contact-item">
-
-                    <div>✉</div>
-
-                    <div>
-                        <small>Email</small>
-                        <p>bhavishna12703@gmail.com</p>
-                    </div>
-
-                </div>
-
-
-                <div class="contact-item">
-
-                    <div>📍</div>
-
-                    <div>
-                        <small>Location</small>
-                        <p>Karaikudi, Tamil Nadu</p>
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <div class="contact-box">
-
-                <div class="terminal-top">
-
-                    <span></span>
-                    <span></span>
-                    <span></span>
-
-                </div>
-
-                <div class="terminal-content">
-
-                    <p>
-                        <span class="green">bhavishna@portfolio</span>:~$
-                    </p>
-
-                    <h3>
-                        Let's build something amazing.
-                    </h3>
-
-                    <a href="mailto:bhavishna12703@gmail.com"
-                       class="contact-btn">
-                        Send me an Email →
+                    <a
+                        href="product-details.html?product=jewellery"
+                        class="primary-btn">
+                        View Details →
                     </a>
 
                 </div>
-
             </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card" data-category="collectibles">
+
+                <img
+                    src="https://images.unsplash.com/photo-1772300933530-f8acdcea091d?auto=format&fit=crop&fm=jpg&q=80&w=700"
+                    alt="Antique Collectibles">
+
+                <div class="product-info">
+
+                    <h3>Antique Collectibles</h3>
+
+                    <p>Unique treasures from the past.</p>
+
+                    <h4>Current Bid: ₹8,000</h4>
+
+                    <button
+                        class="bid-btn"
+                        data-name="Antique Collectibles"
+                        data-price="8000">
+                        Place Bid
+                    </button>
+
+                    <a
+                        href="product-details.html?product=collectibles"
+                        class="primary-btn">
+                        View Details →
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card" data-category="paintings">
+
+                <img
+                    src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=700"
+                    alt="Classic Paintings">
+
+                <div class="product-info">
+
+                    <h3>Classic Paintings</h3>
+
+                    <p>Beautiful historical artwork.</p>
+
+                    <h4>Current Bid: ₹12,000</h4>
+
+                    <button
+                        class="bid-btn"
+                        data-name="Classic Paintings"
+                        data-price="12000">
+                        Place Bid
+                    </button>
+
+                    <a
+                        href="product-details.html?product=paintings"
+                        class="primary-btn">
+                        View Details →
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noResults" style="display:none;">
+            No products found.
+        </p>
+
+    </section>
+
+    <!-- UPCOMING AUCTIONS -->
+    <section class="auctions" id="auctions">
+
+        <div class="auction-content">
+
+            <p>DON'T MISS OUT</p>
+
+            <h2>Discover Our Upcoming Auctions</h2>
+
+            <span>
+                Find extraordinary antiques and participate
+                in exciting bidding experiences.
+            </span>
+
+            <a href="live-bidding.html" class="primary-btn">
+                Discover Auctions →
+            </a>
 
         </div>
 
     </section>
 
+    <!-- EXPERT VALUATION SECTION -->
+    <section class="about" id="valuation">
 
-    <!-- FOOTER -->
+        <p>KNOW YOUR ANTIQUE'S VALUE</p>
 
-    <footer>
-
-        <div class="footer-logo">
-            Bhavishna<span>.</span>
-        </div>
+        <h2>
+            Discover the True Value of Your Treasures.
+        </h2>
 
         <p>
-            B.Tech Information Technology Student
+            Have a rare antique item? Submit its details and
+            request an estimated valuation through our platform.
         </p>
 
-        <p class="copyright">
-            © 2026 Bhavishna K | Portfolio
+        <a href="expert-valuation.html" class="primary-btn">
+            Request Expert Valuation →
+        </a>
+
+    </section>
+
+    <!-- VALUATION REQUESTS DISPLAY -->
+    <section class="valuation-display">
+
+        <div class="section-heading">
+
+            <p>SUBMITTED ANTIQUES</p>
+
+            <h2>Valuation Requests</h2>
+
+            <span>
+                Explore antiques submitted for expert valuation.
+            </span>
+
+        </div>
+
+        <div class="valuation-count" id="homeValuationCount">
+            Loading valuation requests...
+        </div>
+
+        <div class="valuation-grid" id="homeValuationGrid"></div>
+
+    </section>
+
+    <!-- SELLER DASHBOARD SECTION -->
+    <section class="about" id="seller">
+
+        <p>SELL YOUR TREASURES</p>
+
+        <h2>
+            Share Your Antiques With The World.
+        </h2>
+
+        <p>
+            List your valuable antique products, manage your
+            auctions and connect with collectors.
+        </p>
+
+        <a href="seller-dashboard.html" class="primary-btn">
+            Visit Seller Dashboard →
+        </a>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <p>OUR STORY</p>
+
+        <h2>
+            Preserving History, Connecting Collectors.
+        </h2>
+
+        <p>
+            Our platform brings antique lovers and collectors together.
+            Discover authentic treasures, explore their history and
+            experience the excitement of online auctions.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>✦ ANTIQUE AUCTION</h2>
+
+        <p>Where every treasure tells a story.</p>
+
+        <p>
+            © 2026 Antique Auction Platform.
+            All Rights Reserved.
         </p>
 
     </footer>
 
+    <!-- SUPABASE LIBRARY -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+    <!-- EXISTING JAVASCRIPT -->
     <script src="script.js"></script>
 
-</body>
+    <!-- SUPABASE VALUATION REQUESTS -->
+    <script>
 
+        const SUPABASE_URL =
+            "https://rkusqtbmcjjbbbgziqfl.supabase.co";
+
+        const SUPABASE_KEY =
+            "sb_publishable_x7qhKNHHzO8IvRDD6G-uvQ__S1zlARX";
+
+        const supabaseClient = window.supabase.createClient(
+            SUPABASE_URL,
+            SUPABASE_KEY
+        );
+
+        // DISPLAY REQUESTS FROM SUPABASE
+        async function displayHomeValuationRequests() {
+
+            const grid =
+                document.getElementById("homeValuationGrid");
+
+            const count =
+                document.getElementById("homeValuationCount");
+
+            grid.replaceChildren();
+
+            count.textContent = "Loading valuation requests...";
+
+            const { data: requests, error } = await supabaseClient
+                .from("valuation_requests")
+                .select("*")
+                .order("submitted_date", { ascending: false });
+
+            if (error) {
+
+                console.error("Supabase loading error:", error);
+
+                count.textContent =
+                    "Unable to load valuation requests.";
+
+                const errorMessage =
+                    document.createElement("div");
+
+                errorMessage.className = "valuation-empty";
+
+                errorMessage.textContent =
+                    "Could not load requests. Please refresh the page and try again.";
+
+                grid.appendChild(errorMessage);
+
+                return;
+            }
+
+            count.textContent =
+                "Total Requests: " + requests.length;
+
+            if (requests.length === 0) {
+
+                const empty = document.createElement("div");
+
+                empty.className = "valuation-empty";
+
+                empty.textContent =
+                    "No valuation requests submitted yet.";
+
+                grid.appendChild(empty);
+
+                return;
+            }
+
+            requests.forEach((request) => {
+
+                const card = document.createElement("div");
+
+                card.className = "valuation-card";
+
+                const image = document.createElement("img");
+
+                image.alt =
+                    request.product_name || "Antique product";
+
+                image.src = request.image || "";
+
+                if (!request.image) {
+                    image.style.display = "none";
+                }
+
+                const info = document.createElement("div");
+
+                info.className = "valuation-info";
+
+                const heading = document.createElement("h3");
+
+                heading.textContent =
+                    request.product_name || "Unnamed Product";
+
+                const category = document.createElement("p");
+
+                category.textContent =
+                    "Category: " + (request.category || "N/A");
+
+                const age = document.createElement("p");
+
+                age.textContent =
+                    "Estimated Age: " + (request.age || "N/A");
+
+                const price = document.createElement("p");
+
+                price.textContent =
+                    "Expected Price: ₹" + (request.price || "N/A");
+
+                const description = document.createElement("p");
+
+                description.textContent =
+                    "Description: " + (request.description || "N/A");
+
+                const status = document.createElement("span");
+
+                status.className = "valuation-status";
+
+                status.textContent =
+                    "Status: " + (request.status || "Pending");
+
+                const actions = document.createElement("div");
+
+                actions.className = "valuation-actions";
+
+                const approve = document.createElement("button");
+
+                approve.className = "valuation-approve";
+
+                approve.textContent = "Approve";
+
+                approve.disabled = request.status === "Approved";
+
+                approve.addEventListener("click", () => {
+
+                    updateHomeValuationStatus(
+                        request.id,
+                        "Approved"
+                    );
+
+                });
+
+                const reject = document.createElement("button");
+
+                reject.className = "valuation-reject";
+
+                reject.textContent = "Reject";
+
+                reject.disabled = request.status === "Rejected";
+
+                reject.addEventListener("click", () => {
+
+                    updateHomeValuationStatus(
+                        request.id,
+                        "Rejected"
+                    );
+
+                });
+
+                actions.append(approve, reject);
+
+                info.append(
+                    heading,
+                    category,
+                    age,
+                    price,
+                    description,
+                    status,
+                    actions
+                );
+
+                card.append(image, info);
+
+                grid.appendChild(card);
+
+            });
+
+        }
+
+        // UPDATE REQUEST STATUS IN SUPABASE
+        async function updateHomeValuationStatus(
+            requestId,
+            newStatus
+        ) {
+
+            const { error } = await supabaseClient
+                .from("valuation_requests")
+                .update({ status: newStatus })
+                .eq("id", requestId);
+
+            if (error) {
+
+                console.error("Supabase update error:", error);
+
+                alert(
+                    "Unable to update request. Please try again."
+                );
+
+                return;
+            }
+
+            alert(
+                "Request " + newStatus + " successfully!"
+            );
+
+            displayHomeValuationRequests();
+
+        }
+
+        // LOAD REQUESTS WHEN PAGE OPENS
+        displayHomeValuationRequests();
+
+    </script>
+
+</body>
 </html>
